@@ -24,14 +24,7 @@ export const rentalListings: any[] = [];
 export const shortletListings: any[] = [];
 export const newDevelopments: any[] = [];
 
-export const marketStats = {
-  averagePrice: 0,
-  totalListings: 0,
-  priceChange: 0,
-  averagePricePerSqm: 0,
-  totalAgents: 0,
-  totalNeighborhoods: 0,
-};
+export const marketStats: any[] = [];
 
 export const formatPrice = (price: number, currency = "NGN"): string => {
   return new Intl.NumberFormat("en-NG", {
